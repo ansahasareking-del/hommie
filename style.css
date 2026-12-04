@@ -1,0 +1,457 @@
+ /* =====================================
+   BIM 1.0 - STUDENT COLLABORATION PLATFORM
+   COMPLETE WEBSITE STYLING
+===================================== */
+
+
+/* 1. GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* 2. HEADER AND NAVIGATION */
+
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.nav-buttons a {
+    color: white;
+    padding: 10px 16px;
+    border-radius: 5px;
+}
+
+.register-btn {
+    background-color: #fca311;
+}
+
+.register-btn:hover {
+    background-color: #e59400;
+}
+
+
+/* 3. HOME / HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 35px;
+    padding: 70px 8%;
+    background-color: #e5eaf2;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    color: #14213d;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.hero img {
+    width: 420px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #14213d;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+
+/* 4. GENERAL SECTION STYLING */
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #14213d;
+    margin-bottom: 25px;
+}
+
+
+/* 5. ABOUT SECTION */
+
+#about {
+    background-color: white;
+}
+
+#about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+    color: #555;
+}
+
+
+/* 6. FEATURES SECTION */
+
+#features {
+    background-color: #f4f6f9;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature-box {
+    background-color: white;
+    width: 240px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 7px 18px rgba(0,0,0,0.15);
+}
+
+.feature-box h3 {
+    color: #14213d;
+    margin-bottom: 12px;
+}
+
+.feature-box p {
+    color: #666;
+}
+
+
+/* 7. RESOURCES SECTION */
+
+#resources {
+    background-color: white;
+}
+
+#searchInput {
+    width: 60%;
+    max-width: 450px;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #14213d;
+}
+
+button {
+    padding: 13px 22px;
+    background-color: #14213d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+#resourceList {
+    margin-top: 30px;
+}
+
+.resource {
+    background-color: #f4f6f9;
+    max-width: 600px;
+    margin: 15px auto;
+    padding: 22px;
+    border-radius: 8px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.resource:hover {
+    background-color: #e5eaf2;
+}
+
+.resource h3 {
+    color: #14213d;
+    margin-bottom: 8px;
+}
+
+.resource a {
+    color: #14213d;
+    font-weight: bold;
+}
+
+.resource a:hover {
+    color: #fca311;
+}
+
+
+/* 8. CONTACT SECTION */
+
+#contact {
+    background-color: #e5eaf2;
+}
+
+#contact p {
+    margin-bottom: 20px;
+}
+
+#contactForm {
+    max-width: 500px;
+    margin: auto;
+}
+
+#contactForm input,
+#contactForm textarea {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#contactForm textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#contactForm button {
+    width: 100%;
+}
+
+
+/* 9. FOOTER */
+
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+/* 10. LOGIN AND REGISTRATION PAGES */
+
+.auth-container {
+    background-color: white;
+    width: 90%;
+    max-width: 430px;
+    margin: 70px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-container h2 {
+    color: #14213d;
+    margin-bottom: 15px;
+}
+
+.auth-container p {
+    margin: 15px 0;
+}
+
+.auth-container input {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.auth-container input:focus {
+    outline: none;
+    border-color: #14213d;
+}
+
+.auth-container button {
+    width: 100%;
+    margin: 15px 0;
+}
+
+.auth-container a {
+    color: #14213d;
+    font-weight: bold;
+}
+
+.auth-container a:hover {
+    color: #fca311;
+}
+
+
+/* 11. RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 20px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+    }
+
+    section {
+        padding: 45px 20px;
+    }
+
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-box {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    #searchInput {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .auth-container {
+        margin: 35px auto;
+    }
+
+}
+
+
+/* 12. SMALL MOBILE SCREENS */
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    .auth-container {
+        padding: 25px 18px;
+    }
+
+}

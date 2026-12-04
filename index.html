@@ -2,243 +2,16 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
     <title>BIM 1.0 | Student Collaboration Platform</title>
 
+    <!--connect css-->
     <link rel="stylesheet" href="style.css">
-    <style> 
-        /* General Styling */
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    </head>
 
-body {
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-    background-color: #f4f6f9;
-}
-
-
-/* Navigation */
-
-header {
-    background-color: #14213d;
-    color: white;
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
-
-nav a:hover {
-    color: orange;
-}
-
-.nav-buttons a {
-    color: white;
-    text-decoration: none;
-    margin: 5px;
-}
-
-.register-btn {
-    background-color: orange;
-    padding: 10px;
-    border-radius: 5px;
-}
-
-
-/* Home Section */
-
-.hero {
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    padding: 60px 30px;
-    background-color: #e5eaf2;
-    flex-wrap: wrap;
-}
-
-.hero-content {
-    max-width: 450px;
-}
-
-.hero h2 {
-    font-size: 40px;
-    color: #14213d;
-}
-
-.hero p {
-    margin: 20px 0;
-}
-
-.hero img {
-    width: 350px;
-    max-width: 100%;
-    border-radius: 10px;
-}
-
-.main-btn {
-    display: inline-block;
-    background-color: #14213d;
-    color: white;
-    padding: 12px 20px;
-    text-decoration: none;
-    border-radius: 5px;
-}
-
-
-/* General Sections */
-
-section {
-    padding: 50px 25px;
-    text-align: center;
-}
-
-section h2 {
-    color: #14213d;
-    margin-bottom: 20px;
-}
-
-
-/* Features */
-
-.features-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-.feature-box {
-    background-color: white;
-    padding: 25px;
-    width: 220px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-}
-
-
-/* Resources */
-
-#searchInput {
-    padding: 12px;
-    width: 60%;
-    max-width: 400px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-button {
-    padding: 12px 20px;
-    background-color: #14213d;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.resource {
-    background-color: white;
-    margin: 15px auto;
-    padding: 20px;
-    max-width: 500px;
-    border-radius: 8px;
-}
-
-
-/* Contact */
-
-form {
-    max-width: 450px;
-    margin: auto;
-}
-
-form input,
-form textarea {
-    width: 100%;
-    padding: 12px;
-    margin: 10px 0;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-
-/* Footer */
-
-footer {
-    background-color: #14213d;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-
-/* Registration and Login */
-
-.auth-container {
-    background-color: white;
-    max-width: 400px;
-    margin: 60px auto;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-}
-
-.auth-container input {
-    width: 100%;
-    padding: 12px;
-    margin: 10px 0;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-.auth-container button {
-    width: 100%;
-    margin-top: 10px;
-}
-
-.auth-container a {
-    color: #14213d;
-}
-
-
-/* Mobile Responsiveness */
-
-@media (max-width: 768px) {
-
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .hero {
-        flex-direction: column;
-        gap: 25px;
-    }
-
-    .hero h2 {
-        font-size: 30px;
-    }
-
-}
-    </style>
-</head>
 
 <body>
 
@@ -255,13 +28,19 @@ footer {
         </nav>
 
         <div class="nav-buttons">
+
             <a href="login.html">Login</a>
-            <a href="register.html" class="register-btn">Register</a>
+
+            <a href="register.html" class="register-btn">
+                Register
+            </a>
         </div>
+
     </header>
 
 
     <!-- Home Section -->
+
     <section id="home" class="hero">
 
         <div class="hero-content">
@@ -293,6 +72,11 @@ footer {
             BIM 1.0 is a student collaboration platform
             designed to help students connect, communicate,
             share academic resources and learn together.
+
+            Our goal is to create an academic environment
+             where students can support one another,
+              exchange ideas and improve their learning experience. 
+              Join us today and be part of a vibrant student community!
         </p>
 
     </section>
@@ -306,23 +90,42 @@ footer {
         <div class="features-container">
 
             <div class="feature-box">
+
                 <h3>Student Community</h3>
-                <p>Connect and interact with other students.</p>
+
+                <p>Connect and interact with other students 
+                    from different programs.
+                </p>
+
             </div>
 
             <div class="feature-box">
+
                 <h3>Academic Resources</h3>
-                <p>Access useful learning materials.</p>
+
+                <p>
+                    Access useful lectures,
+                    study materials and past questions.
+                </p>
+
             </div>
 
             <div class="feature-box">
+
                 <h3>Collaboration</h3>
-                <p>Work together on academic activities.</p>
+
+                <p>Work together with other students 
+                    on academic activities.
+                </p>
+
             </div>
 
             <div class="feature-box">
+
                 <h3>Communication</h3>
-                <p>Share ideas and communicate with others.</p>
+
+                <p>Share ideas and communicate
+                     with other members.</p>
             </div>
 
         </div>
@@ -331,8 +134,12 @@ footer {
 
 
     <!-- Resources Section -->
-    <section id="resources">
 
+    <section id="resources">
+<p>
+    Find useful materials to support your studies.
+
+</p>
         <h2>Student Resources</h2>
 
         <input
@@ -341,13 +148,21 @@ footer {
             placeholder="Search for academic resources..."
         >
 
-        <button onclick="searchWebsite()">Search</button>
+        <button onclick="searchWebsite()">
+            Search
+        </button>
+
+        <!-- Available Resources -->
 
         <div id="resourceList">
 
             <div class="resource">
+
                 <h3>Lecture Notes</h3>
-                <p>Access lecture notes and study materials.</p>
+
+                <p>
+                    Access lecture notes and study materials.
+                </p>
             </div>
 
             <div class="resource">
@@ -379,7 +194,7 @@ footer {
 
         <h2>Contact Us</h2>
 
-        <p>Have questions? Get in touch with us.</p>
+        <p>Have questions or suggestions? Get in touch with us.</p>
 
         <form id="contactForm">
 
@@ -402,6 +217,8 @@ footer {
         <p>&copy; 2026 BIM 1.0. All Rights Reserved.</p>
 
     </footer>
+
+    
 
     <script src="script.js"></script>
 
